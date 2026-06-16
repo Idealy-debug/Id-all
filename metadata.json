@@ -1,0 +1,6 @@
+{
+  "name": "OM Olona Milamina",
+  "description": "Application de Productivité Tout-en-Un (Notes, Tâches, Agenda et Lecture Biblique)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
